@@ -1,0 +1,1017 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		7612D57D2F677A9B00AF4F9E /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7612D57C2F677A9B00AF4F9E /* AppDelegate.swift */; };
+		7612D57F2F677A9B00AF4F9E /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7612D57E2F677A9B00AF4F9E /* SceneDelegate.swift */; };
+		7612D5822F677A9B00AF4F9E /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 7612D5802F677A9B00AF4F9E /* LaunchScreen.storyboard */; };
+		7612D5852F677A9B00AF4F9E /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 7612D5832F677A9B00AF4F9E /* Main.storyboard */; };
+		7612D58E2F677A9B00AF4F9E /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7612D58D2F677A9B00AF4F9E /* AppDelegate.swift */; };
+		7612D5912F677A9B00AF4F9E /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 7612D58F2F677A9B00AF4F9E /* Main.storyboard */; };
+		7612D5982F677A9B00AF4F9E /* Scholaflow Extension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 7612D5972F677A9B00AF4F9E /* Scholaflow Extension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		7612D5A22F677A9B00AF4F9E /* Scholaflow Extension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 7612D5A12F677A9B00AF4F9E /* Scholaflow Extension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		7612D5A72F677A9B00AF4F9E /* Main.html in Resources */ = {isa = PBXBuildFile; fileRef = 7612D56C2F677A9900AF4F9E /* Main.html */; };
+		7612D5A82F677A9B00AF4F9E /* Main.html in Resources */ = {isa = PBXBuildFile; fileRef = 7612D56C2F677A9900AF4F9E /* Main.html */; };
+		7612D5A92F677A9B00AF4F9E /* Icon.png in Resources */ = {isa = PBXBuildFile; fileRef = 7612D56E2F677A9900AF4F9E /* Icon.png */; };
+		7612D5AA2F677A9B00AF4F9E /* Icon.png in Resources */ = {isa = PBXBuildFile; fileRef = 7612D56E2F677A9900AF4F9E /* Icon.png */; };
+		7612D5AB2F677A9B00AF4F9E /* Style.css in Resources */ = {isa = PBXBuildFile; fileRef = 7612D56F2F677A9900AF4F9E /* Style.css */; };
+		7612D5AC2F677A9B00AF4F9E /* Style.css in Resources */ = {isa = PBXBuildFile; fileRef = 7612D56F2F677A9900AF4F9E /* Style.css */; };
+		7612D5AD2F677A9B00AF4F9E /* Script.js in Resources */ = {isa = PBXBuildFile; fileRef = 7612D5702F677A9900AF4F9E /* Script.js */; };
+		7612D5AE2F677A9B00AF4F9E /* Script.js in Resources */ = {isa = PBXBuildFile; fileRef = 7612D5702F677A9900AF4F9E /* Script.js */; };
+		7612D5AF2F677A9B00AF4F9E /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7612D5712F677A9900AF4F9E /* ViewController.swift */; };
+		7612D5B02F677A9B00AF4F9E /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7612D5712F677A9900AF4F9E /* ViewController.swift */; };
+		7612D5B12F677A9B00AF4F9E /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 7612D5722F677A9B00AF4F9E /* Assets.xcassets */; };
+		7612D5B22F677A9B00AF4F9E /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 7612D5722F677A9B00AF4F9E /* Assets.xcassets */; };
+		7612D5B32F677A9B00AF4F9E /* SafariWebExtensionHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7612D5742F677A9B00AF4F9E /* SafariWebExtensionHandler.swift */; };
+		7612D5B42F677A9B00AF4F9E /* SafariWebExtensionHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7612D5742F677A9B00AF4F9E /* SafariWebExtensionHandler.swift */; };
+		7612D5D02F677AA100AF4F9E /* background in Resources */ = {isa = PBXBuildFile; fileRef = 7612D5C62F677AA100AF4F9E /* background */; };
+		7612D5D12F677AA100AF4F9E /* translators in Resources */ = {isa = PBXBuildFile; fileRef = 7612D5C72F677AA100AF4F9E /* translators */; };
+		7612D5D22F677AA100AF4F9E /* ui in Resources */ = {isa = PBXBuildFile; fileRef = 7612D5C82F677AA100AF4F9E /* ui */; };
+		7612D5D32F677AA100AF4F9E /* screenshots in Resources */ = {isa = PBXBuildFile; fileRef = 7612D5C92F677AA100AF4F9E /* screenshots */; };
+		7612D5D42F677AA100AF4F9E /* core in Resources */ = {isa = PBXBuildFile; fileRef = 7612D5CA2F677AA100AF4F9E /* core */; };
+		7612D5D52F677AA100AF4F9E /* content in Resources */ = {isa = PBXBuildFile; fileRef = 7612D5CB2F677AA100AF4F9E /* content */; };
+		7612D5D62F677AA100AF4F9E /* README.md in Resources */ = {isa = PBXBuildFile; fileRef = 7612D5CC2F677AA100AF4F9E /* README.md */; };
+		7612D5D72F677AA100AF4F9E /* package-lock.json in Resources */ = {isa = PBXBuildFile; fileRef = 7612D5CD2F677AA100AF4F9E /* package-lock.json */; };
+		7612D5D82F677AA100AF4F9E /* icons in Resources */ = {isa = PBXBuildFile; fileRef = 7612D5CE2F677AA100AF4F9E /* icons */; };
+		7612D5D92F677AA100AF4F9E /* manifest.json in Resources */ = {isa = PBXBuildFile; fileRef = 7612D5CF2F677AA100AF4F9E /* manifest.json */; };
+		7612D5DA2F677AA100AF4F9E /* background in Resources */ = {isa = PBXBuildFile; fileRef = 7612D5C62F677AA100AF4F9E /* background */; };
+		7612D5DB2F677AA100AF4F9E /* translators in Resources */ = {isa = PBXBuildFile; fileRef = 7612D5C72F677AA100AF4F9E /* translators */; };
+		7612D5DC2F677AA100AF4F9E /* ui in Resources */ = {isa = PBXBuildFile; fileRef = 7612D5C82F677AA100AF4F9E /* ui */; };
+		7612D5DD2F677AA100AF4F9E /* screenshots in Resources */ = {isa = PBXBuildFile; fileRef = 7612D5C92F677AA100AF4F9E /* screenshots */; };
+		7612D5DE2F677AA100AF4F9E /* core in Resources */ = {isa = PBXBuildFile; fileRef = 7612D5CA2F677AA100AF4F9E /* core */; };
+		7612D5DF2F677AA100AF4F9E /* content in Resources */ = {isa = PBXBuildFile; fileRef = 7612D5CB2F677AA100AF4F9E /* content */; };
+		7612D5E02F677AA100AF4F9E /* README.md in Resources */ = {isa = PBXBuildFile; fileRef = 7612D5CC2F677AA100AF4F9E /* README.md */; };
+		7612D5E12F677AA100AF4F9E /* package-lock.json in Resources */ = {isa = PBXBuildFile; fileRef = 7612D5CD2F677AA100AF4F9E /* package-lock.json */; };
+		7612D5E22F677AA100AF4F9E /* icons in Resources */ = {isa = PBXBuildFile; fileRef = 7612D5CE2F677AA100AF4F9E /* icons */; };
+		7612D5E32F677AA100AF4F9E /* manifest.json in Resources */ = {isa = PBXBuildFile; fileRef = 7612D5CF2F677AA100AF4F9E /* manifest.json */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		7612D5992F677A9B00AF4F9E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 7612D5662F677A9900AF4F9E /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 7612D5962F677A9B00AF4F9E;
+			remoteInfo = "Scholaflow Extension (iOS)";
+		};
+		7612D5A32F677A9B00AF4F9E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 7612D5662F677A9900AF4F9E /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 7612D5A02F677A9B00AF4F9E;
+			remoteInfo = "Scholaflow Extension (macOS)";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		7612D5BA2F677A9B00AF4F9E /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				7612D5982F677A9B00AF4F9E /* Scholaflow Extension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7612D5C12F677A9B00AF4F9E /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				7612D5A22F677A9B00AF4F9E /* Scholaflow Extension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		7612D56D2F677A9900AF4F9E /* Base */ = {isa = PBXFileReference; lastKnownFileType = text.html; name = Base; path = Base.lproj/Main.html; sourceTree = "<group>"; };
+		7612D56E2F677A9900AF4F9E /* Icon.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = Icon.png; sourceTree = "<group>"; };
+		7612D56F2F677A9900AF4F9E /* Style.css */ = {isa = PBXFileReference; lastKnownFileType = text.css; path = Style.css; sourceTree = "<group>"; };
+		7612D5702F677A9900AF4F9E /* Script.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = Script.js; sourceTree = "<group>"; };
+		7612D5712F677A9900AF4F9E /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		7612D5722F677A9B00AF4F9E /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		7612D5742F677A9B00AF4F9E /* SafariWebExtensionHandler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SafariWebExtensionHandler.swift; sourceTree = "<group>"; };
+		7612D5792F677A9B00AF4F9E /* Scholaflow.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Scholaflow.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		7612D57C2F677A9B00AF4F9E /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		7612D57E2F677A9B00AF4F9E /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		7612D5812F677A9B00AF4F9E /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		7612D5842F677A9B00AF4F9E /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		7612D5862F677A9B00AF4F9E /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		7612D58B2F677A9B00AF4F9E /* Scholaflow.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Scholaflow.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		7612D58D2F677A9B00AF4F9E /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		7612D5902F677A9B00AF4F9E /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		7612D5922F677A9B00AF4F9E /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		7612D5972F677A9B00AF4F9E /* Scholaflow Extension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = "Scholaflow Extension.appex"; sourceTree = BUILT_PRODUCTS_DIR; };
+		7612D59C2F677A9B00AF4F9E /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		7612D5A12F677A9B00AF4F9E /* Scholaflow Extension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = "Scholaflow Extension.appex"; sourceTree = BUILT_PRODUCTS_DIR; };
+		7612D5A62F677A9B00AF4F9E /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		7612D5C62F677AA100AF4F9E /* background */ = {isa = PBXFileReference; lastKnownFileType = folder; name = background; path = "../../../../../../Users/tferrer/repos/paperhub-extension/background"; sourceTree = "<group>"; };
+		7612D5C72F677AA100AF4F9E /* translators */ = {isa = PBXFileReference; lastKnownFileType = folder; name = translators; path = "../../../../../../Users/tferrer/repos/paperhub-extension/translators"; sourceTree = "<group>"; };
+		7612D5C82F677AA100AF4F9E /* ui */ = {isa = PBXFileReference; lastKnownFileType = folder; name = ui; path = "../../../../../../Users/tferrer/repos/paperhub-extension/ui"; sourceTree = "<group>"; };
+		7612D5C92F677AA100AF4F9E /* screenshots */ = {isa = PBXFileReference; lastKnownFileType = folder; name = screenshots; path = "../../../../../../Users/tferrer/repos/paperhub-extension/screenshots"; sourceTree = "<group>"; };
+		7612D5CA2F677AA100AF4F9E /* core */ = {isa = PBXFileReference; lastKnownFileType = folder; name = core; path = "../../../../../../Users/tferrer/repos/paperhub-extension/core"; sourceTree = "<group>"; };
+		7612D5CB2F677AA100AF4F9E /* content */ = {isa = PBXFileReference; lastKnownFileType = folder; name = content; path = "../../../../../../Users/tferrer/repos/paperhub-extension/content"; sourceTree = "<group>"; };
+		7612D5CC2F677AA100AF4F9E /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; name = README.md; path = "../../../../../../Users/tferrer/repos/paperhub-extension/README.md"; sourceTree = "<group>"; };
+		7612D5CD2F677AA100AF4F9E /* package-lock.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; name = "package-lock.json"; path = "../../../../../../Users/tferrer/repos/paperhub-extension/package-lock.json"; sourceTree = "<group>"; };
+		7612D5CE2F677AA100AF4F9E /* icons */ = {isa = PBXFileReference; lastKnownFileType = folder; name = icons; path = "../../../../../../Users/tferrer/repos/paperhub-extension/icons"; sourceTree = "<group>"; };
+		7612D5CF2F677AA100AF4F9E /* manifest.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; name = manifest.json; path = "../../../../../../Users/tferrer/repos/paperhub-extension/manifest.json"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		7612D5762F677A9B00AF4F9E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7612D5882F677A9B00AF4F9E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7612D5942F677A9B00AF4F9E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7612D59E2F677A9B00AF4F9E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		7612D5652F677A9900AF4F9E = {
+			isa = PBXGroup;
+			children = (
+				7612D56A2F677A9900AF4F9E /* Shared (App) */,
+				7612D5732F677A9B00AF4F9E /* Shared (Extension) */,
+				7612D57B2F677A9B00AF4F9E /* iOS (App) */,
+				7612D58C2F677A9B00AF4F9E /* macOS (App) */,
+				7612D59B2F677A9B00AF4F9E /* iOS (Extension) */,
+				7612D5A52F677A9B00AF4F9E /* macOS (Extension) */,
+				7612D57A2F677A9B00AF4F9E /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		7612D56A2F677A9900AF4F9E /* Shared (App) */ = {
+			isa = PBXGroup;
+			children = (
+				7612D5712F677A9900AF4F9E /* ViewController.swift */,
+				7612D5722F677A9B00AF4F9E /* Assets.xcassets */,
+				7612D56B2F677A9900AF4F9E /* Resources */,
+			);
+			path = "Shared (App)";
+			sourceTree = "<group>";
+		};
+		7612D56B2F677A9900AF4F9E /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				7612D56C2F677A9900AF4F9E /* Main.html */,
+				7612D56E2F677A9900AF4F9E /* Icon.png */,
+				7612D56F2F677A9900AF4F9E /* Style.css */,
+				7612D5702F677A9900AF4F9E /* Script.js */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		7612D5732F677A9B00AF4F9E /* Shared (Extension) */ = {
+			isa = PBXGroup;
+			children = (
+				7612D5C52F677AA100AF4F9E /* Resources */,
+				7612D5742F677A9B00AF4F9E /* SafariWebExtensionHandler.swift */,
+			);
+			path = "Shared (Extension)";
+			sourceTree = "<group>";
+		};
+		7612D57A2F677A9B00AF4F9E /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				7612D5792F677A9B00AF4F9E /* Scholaflow.app */,
+				7612D58B2F677A9B00AF4F9E /* Scholaflow.app */,
+				7612D5972F677A9B00AF4F9E /* Scholaflow Extension.appex */,
+				7612D5A12F677A9B00AF4F9E /* Scholaflow Extension.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		7612D57B2F677A9B00AF4F9E /* iOS (App) */ = {
+			isa = PBXGroup;
+			children = (
+				7612D57C2F677A9B00AF4F9E /* AppDelegate.swift */,
+				7612D57E2F677A9B00AF4F9E /* SceneDelegate.swift */,
+				7612D5802F677A9B00AF4F9E /* LaunchScreen.storyboard */,
+				7612D5832F677A9B00AF4F9E /* Main.storyboard */,
+				7612D5862F677A9B00AF4F9E /* Info.plist */,
+			);
+			path = "iOS (App)";
+			sourceTree = "<group>";
+		};
+		7612D58C2F677A9B00AF4F9E /* macOS (App) */ = {
+			isa = PBXGroup;
+			children = (
+				7612D58D2F677A9B00AF4F9E /* AppDelegate.swift */,
+				7612D58F2F677A9B00AF4F9E /* Main.storyboard */,
+				7612D5922F677A9B00AF4F9E /* Info.plist */,
+			);
+			path = "macOS (App)";
+			sourceTree = "<group>";
+		};
+		7612D59B2F677A9B00AF4F9E /* iOS (Extension) */ = {
+			isa = PBXGroup;
+			children = (
+				7612D59C2F677A9B00AF4F9E /* Info.plist */,
+			);
+			path = "iOS (Extension)";
+			sourceTree = "<group>";
+		};
+		7612D5A52F677A9B00AF4F9E /* macOS (Extension) */ = {
+			isa = PBXGroup;
+			children = (
+				7612D5A62F677A9B00AF4F9E /* Info.plist */,
+			);
+			path = "macOS (Extension)";
+			sourceTree = "<group>";
+		};
+		7612D5C52F677AA100AF4F9E /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				7612D5C62F677AA100AF4F9E /* background */,
+				7612D5C72F677AA100AF4F9E /* translators */,
+				7612D5C82F677AA100AF4F9E /* ui */,
+				7612D5C92F677AA100AF4F9E /* screenshots */,
+				7612D5CA2F677AA100AF4F9E /* core */,
+				7612D5CB2F677AA100AF4F9E /* content */,
+				7612D5CC2F677AA100AF4F9E /* README.md */,
+				7612D5CD2F677AA100AF4F9E /* package-lock.json */,
+				7612D5CE2F677AA100AF4F9E /* icons */,
+				7612D5CF2F677AA100AF4F9E /* manifest.json */,
+			);
+			name = Resources;
+			path = "Shared (Extension)";
+			sourceTree = SOURCE_ROOT;
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		7612D5782F677A9B00AF4F9E /* Scholaflow (iOS) */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7612D5BB2F677A9B00AF4F9E /* Build configuration list for PBXNativeTarget "Scholaflow (iOS)" */;
+			buildPhases = (
+				7612D5752F677A9B00AF4F9E /* Sources */,
+				7612D5762F677A9B00AF4F9E /* Frameworks */,
+				7612D5772F677A9B00AF4F9E /* Resources */,
+				7612D5BA2F677A9B00AF4F9E /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				7612D59A2F677A9B00AF4F9E /* PBXTargetDependency */,
+			);
+			name = "Scholaflow (iOS)";
+			packageProductDependencies = (
+			);
+			productName = "Scholaflow (iOS)";
+			productReference = 7612D5792F677A9B00AF4F9E /* Scholaflow.app */;
+			productType = "com.apple.product-type.application";
+		};
+		7612D58A2F677A9B00AF4F9E /* Scholaflow (macOS) */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7612D5C22F677A9B00AF4F9E /* Build configuration list for PBXNativeTarget "Scholaflow (macOS)" */;
+			buildPhases = (
+				7612D5872F677A9B00AF4F9E /* Sources */,
+				7612D5882F677A9B00AF4F9E /* Frameworks */,
+				7612D5892F677A9B00AF4F9E /* Resources */,
+				7612D5C12F677A9B00AF4F9E /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				7612D5A42F677A9B00AF4F9E /* PBXTargetDependency */,
+			);
+			name = "Scholaflow (macOS)";
+			packageProductDependencies = (
+			);
+			productName = "Scholaflow (macOS)";
+			productReference = 7612D58B2F677A9B00AF4F9E /* Scholaflow.app */;
+			productType = "com.apple.product-type.application";
+		};
+		7612D5962F677A9B00AF4F9E /* Scholaflow Extension (iOS) */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7612D5B72F677A9B00AF4F9E /* Build configuration list for PBXNativeTarget "Scholaflow Extension (iOS)" */;
+			buildPhases = (
+				7612D5932F677A9B00AF4F9E /* Sources */,
+				7612D5942F677A9B00AF4F9E /* Frameworks */,
+				7612D5952F677A9B00AF4F9E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "Scholaflow Extension (iOS)";
+			packageProductDependencies = (
+			);
+			productName = "Scholaflow Extension (iOS)";
+			productReference = 7612D5972F677A9B00AF4F9E /* Scholaflow Extension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		7612D5A02F677A9B00AF4F9E /* Scholaflow Extension (macOS) */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7612D5BE2F677A9B00AF4F9E /* Build configuration list for PBXNativeTarget "Scholaflow Extension (macOS)" */;
+			buildPhases = (
+				7612D59D2F677A9B00AF4F9E /* Sources */,
+				7612D59E2F677A9B00AF4F9E /* Frameworks */,
+				7612D59F2F677A9B00AF4F9E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "Scholaflow Extension (macOS)";
+			packageProductDependencies = (
+			);
+			productName = "Scholaflow Extension (macOS)";
+			productReference = 7612D5A12F677A9B00AF4F9E /* Scholaflow Extension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		7612D5662F677A9900AF4F9E /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2630;
+				LastUpgradeCheck = 2630;
+				TargetAttributes = {
+					7612D5782F677A9B00AF4F9E = {
+						CreatedOnToolsVersion = 26.3;
+					};
+					7612D58A2F677A9B00AF4F9E = {
+						CreatedOnToolsVersion = 26.3;
+					};
+					7612D5962F677A9B00AF4F9E = {
+						CreatedOnToolsVersion = 26.3;
+					};
+					7612D5A02F677A9B00AF4F9E = {
+						CreatedOnToolsVersion = 26.3;
+					};
+				};
+			};
+			buildConfigurationList = 7612D5692F677A9900AF4F9E /* Build configuration list for PBXProject "Scholaflow" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 7612D5652F677A9900AF4F9E;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 7612D57A2F677A9B00AF4F9E /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				7612D5782F677A9B00AF4F9E /* Scholaflow (iOS) */,
+				7612D58A2F677A9B00AF4F9E /* Scholaflow (macOS) */,
+				7612D5962F677A9B00AF4F9E /* Scholaflow Extension (iOS) */,
+				7612D5A02F677A9B00AF4F9E /* Scholaflow Extension (macOS) */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		7612D5772F677A9B00AF4F9E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7612D5A92F677A9B00AF4F9E /* Icon.png in Resources */,
+				7612D5822F677A9B00AF4F9E /* LaunchScreen.storyboard in Resources */,
+				7612D5A72F677A9B00AF4F9E /* Main.html in Resources */,
+				7612D5AD2F677A9B00AF4F9E /* Script.js in Resources */,
+				7612D5B12F677A9B00AF4F9E /* Assets.xcassets in Resources */,
+				7612D5852F677A9B00AF4F9E /* Main.storyboard in Resources */,
+				7612D5AB2F677A9B00AF4F9E /* Style.css in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7612D5892F677A9B00AF4F9E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7612D5AA2F677A9B00AF4F9E /* Icon.png in Resources */,
+				7612D5AC2F677A9B00AF4F9E /* Style.css in Resources */,
+				7612D5912F677A9B00AF4F9E /* Main.storyboard in Resources */,
+				7612D5AE2F677A9B00AF4F9E /* Script.js in Resources */,
+				7612D5B22F677A9B00AF4F9E /* Assets.xcassets in Resources */,
+				7612D5A82F677A9B00AF4F9E /* Main.html in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7612D5952F677A9B00AF4F9E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7612D5DF2F677AA100AF4F9E /* content in Resources */,
+				7612D5DE2F677AA100AF4F9E /* core in Resources */,
+				7612D5E32F677AA100AF4F9E /* manifest.json in Resources */,
+				7612D5DD2F677AA100AF4F9E /* screenshots in Resources */,
+				7612D5E22F677AA100AF4F9E /* icons in Resources */,
+				7612D5E12F677AA100AF4F9E /* package-lock.json in Resources */,
+				7612D5E02F677AA100AF4F9E /* README.md in Resources */,
+				7612D5DB2F677AA100AF4F9E /* translators in Resources */,
+				7612D5DC2F677AA100AF4F9E /* ui in Resources */,
+				7612D5DA2F677AA100AF4F9E /* background in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7612D59F2F677A9B00AF4F9E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7612D5D52F677AA100AF4F9E /* content in Resources */,
+				7612D5D42F677AA100AF4F9E /* core in Resources */,
+				7612D5D92F677AA100AF4F9E /* manifest.json in Resources */,
+				7612D5D32F677AA100AF4F9E /* screenshots in Resources */,
+				7612D5D82F677AA100AF4F9E /* icons in Resources */,
+				7612D5D72F677AA100AF4F9E /* package-lock.json in Resources */,
+				7612D5D62F677AA100AF4F9E /* README.md in Resources */,
+				7612D5D12F677AA100AF4F9E /* translators in Resources */,
+				7612D5D22F677AA100AF4F9E /* ui in Resources */,
+				7612D5D02F677AA100AF4F9E /* background in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		7612D5752F677A9B00AF4F9E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7612D5AF2F677A9B00AF4F9E /* ViewController.swift in Sources */,
+				7612D57D2F677A9B00AF4F9E /* AppDelegate.swift in Sources */,
+				7612D57F2F677A9B00AF4F9E /* SceneDelegate.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7612D5872F677A9B00AF4F9E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7612D5B02F677A9B00AF4F9E /* ViewController.swift in Sources */,
+				7612D58E2F677A9B00AF4F9E /* AppDelegate.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7612D5932F677A9B00AF4F9E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7612D5B32F677A9B00AF4F9E /* SafariWebExtensionHandler.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7612D59D2F677A9B00AF4F9E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7612D5B42F677A9B00AF4F9E /* SafariWebExtensionHandler.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		7612D59A2F677A9B00AF4F9E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 7612D5962F677A9B00AF4F9E /* Scholaflow Extension (iOS) */;
+			targetProxy = 7612D5992F677A9B00AF4F9E /* PBXContainerItemProxy */;
+		};
+		7612D5A42F677A9B00AF4F9E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 7612D5A02F677A9B00AF4F9E /* Scholaflow Extension (macOS) */;
+			targetProxy = 7612D5A32F677A9B00AF4F9E /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		7612D56C2F677A9900AF4F9E /* Main.html */ = {
+			isa = PBXVariantGroup;
+			children = (
+				7612D56D2F677A9900AF4F9E /* Base */,
+			);
+			name = Main.html;
+			sourceTree = "<group>";
+		};
+		7612D5802F677A9B00AF4F9E /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				7612D5812F677A9B00AF4F9E /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+		7612D5832F677A9B00AF4F9E /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				7612D5842F677A9B00AF4F9E /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+		7612D58F2F677A9B00AF4F9E /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				7612D5902F677A9B00AF4F9E /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		7612D5B52F677A9B00AF4F9E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		7612D5B62F677A9B00AF4F9E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		7612D5B82F677A9B00AF4F9E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "iOS (Extension)/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Scholaflow Extension";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = dev.tferrer.scholaflow.Extension;
+				PRODUCT_NAME = "Scholaflow Extension";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		7612D5B92F677A9B00AF4F9E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "iOS (Extension)/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Scholaflow Extension";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = dev.tferrer.scholaflow.Extension;
+				PRODUCT_NAME = "Scholaflow Extension";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		7612D5BC2F677A9B00AF4F9E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "iOS (App)/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = Scholaflow;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+					"-framework",
+					WebKit,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = dev.tferrer.scholaflow;
+				PRODUCT_NAME = Scholaflow;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		7612D5BD2F677A9B00AF4F9E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "iOS (App)/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = Scholaflow;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+					"-framework",
+					WebKit,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = dev.tferrer.scholaflow;
+				PRODUCT_NAME = Scholaflow;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		7612D5BF2F677A9B00AF4F9E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "macOS (Extension)/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Scholaflow Extension";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 10.14;
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = dev.tferrer.scholaflow.Extension;
+				PRODUCT_NAME = "Scholaflow Extension";
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		7612D5C02F677A9B00AF4F9E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "macOS (Extension)/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Scholaflow Extension";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 10.14;
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = dev.tferrer.scholaflow.Extension;
+				PRODUCT_NAME = "Scholaflow Extension";
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		7612D5C32F677A9B00AF4F9E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "macOS (App)/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = Scholaflow;
+				INFOPLIST_KEY_NSMainStoryboardFile = Main;
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 10.14;
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+					"-framework",
+					WebKit,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = dev.tferrer.scholaflow;
+				PRODUCT_NAME = Scholaflow;
+				REGISTER_APP_GROUPS = YES;
+				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		7612D5C42F677A9B00AF4F9E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "macOS (App)/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = Scholaflow;
+				INFOPLIST_KEY_NSMainStoryboardFile = Main;
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 10.14;
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+					"-framework",
+					WebKit,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = dev.tferrer.scholaflow;
+				PRODUCT_NAME = Scholaflow;
+				REGISTER_APP_GROUPS = YES;
+				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		7612D5692F677A9900AF4F9E /* Build configuration list for PBXProject "Scholaflow" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7612D5B52F677A9B00AF4F9E /* Debug */,
+				7612D5B62F677A9B00AF4F9E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		7612D5B72F677A9B00AF4F9E /* Build configuration list for PBXNativeTarget "Scholaflow Extension (iOS)" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7612D5B82F677A9B00AF4F9E /* Debug */,
+				7612D5B92F677A9B00AF4F9E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		7612D5BB2F677A9B00AF4F9E /* Build configuration list for PBXNativeTarget "Scholaflow (iOS)" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7612D5BC2F677A9B00AF4F9E /* Debug */,
+				7612D5BD2F677A9B00AF4F9E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		7612D5BE2F677A9B00AF4F9E /* Build configuration list for PBXNativeTarget "Scholaflow Extension (macOS)" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7612D5BF2F677A9B00AF4F9E /* Debug */,
+				7612D5C02F677A9B00AF4F9E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		7612D5C22F677A9B00AF4F9E /* Build configuration list for PBXNativeTarget "Scholaflow (macOS)" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7612D5C32F677A9B00AF4F9E /* Debug */,
+				7612D5C42F677A9B00AF4F9E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 7612D5662F677A9900AF4F9E /* Project object */;
+}
